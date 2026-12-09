@@ -1,0 +1,6 @@
+id=wirelessFirmwareNH
+name=Wireless firmware for Kali Nethunter
+version=v1
+versionCode=1
+author=Æsir
+description=Adds firmware for wireless USB dongles (mounted in /vendor/firmware) To be used alongside Kali Nethunter.
